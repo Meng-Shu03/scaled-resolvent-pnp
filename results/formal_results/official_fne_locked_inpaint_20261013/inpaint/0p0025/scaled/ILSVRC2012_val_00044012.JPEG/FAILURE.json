@@ -1,0 +1,19 @@
+{
+  "task": "inpaint",
+  "sigma": 0.0025,
+  "method": "scaled",
+  "image": "ILSVRC2012_val_00044012.JPEG.png",
+  "outer_iteration": 1,
+  "delta": 0.1,
+  "inner_info": {
+    "calls": 200,
+    "residual": null,
+    "threshold": 0.05,
+    "output_bound": null,
+    "max_residual_ratio": null,
+    "met_tolerance": false
+  },
+  "s_norm": 133.90248107910156,
+  "u_finite": false,
+  "p_finite": false
+}

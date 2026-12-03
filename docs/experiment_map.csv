@@ -1,0 +1,13 @@
+section,item,experiment,evidence,runner,notes
+8.1,Table 2,Frozen observation radii,restoration/formal_inputs/fne_locked_20261013/manifest.json,prepare_locked_observations.py,No GPU for reading constants
+8.2,Table 3; Figure 2,"Restricted-step model, 240 runs",results/formal_results/fne_external_20261014,run_fne_external_20261014.py,Figure 2 requires images; restricted subset of 1140 total
+8.3,Table 4; Figure 3,"Seven-image fixed-model study, 196 runs",results/formal_results/fne_soft_model_full_20261014,run_fne_soft_model_20261014.py --images 7,Figure 3 scalar traces supplied separately
+8.4,Table 5,"Certified denoiser, 140 runs",results/formal_results/certified_fne_locked_full_20261014,run_certified_fne_locked.py,Five noise levels; two tasks; two methods
+8.5,Table 6,"External BSDS subset, 900 runs",results/formal_results/fne_external_20261014,run_fne_external_20261014.py,External subset of same 1140-run archive
+8.6,Table 7,Warm-start efficiency and confidence intervals,results/formal_results/fne_external_20261014/COMPLETE.json,scripts/reproduce_tables.py,10000 image-level bootstrap resamples; seed 20261015
+8.6,Table 8,Inner tolerance ablation,results/formal_results/certified_fne_summary_20261014/inner_C_ablation.csv,run_certified_fne_locked.py,"C=1,0.1,0.01"
+8.7,Table 9,Residual certificate; 96 network and 12 analytic cases,results/certificate_validation,run_scaled_certificate_validation_20261112.py,1638 network trace records; numerical reference tolerance 1e-13
+A.2,Table A1,Official denoiser deblurring,results/formal_results/official_fne_locked_deblur_20261013,run_official_fne_locked.py,Retain all reported successful/failed statuses
+A.2,Table A2,Official Direct inpainting,results/formal_results/official_fne_locked_inpaint_20261013,run_official_fne_locked.py --task inpaint --methods direct,Only Direct aggregated; incomplete Scaled records retained
+A.3,Table A3,Step-size ablation,results/formal_results/certified_fne_summary_20261014/tau_ablation.csv,run_certified_fne_locked.py,"tau=0.25,0.4,0.5"
+8.6,Text: cap 10/11,Inner cap success and failure records,results/formal_results/certified_fne_innerM10_sig010_20261014,run_certified_fne_locked.py,Also innerM11; failures are retained

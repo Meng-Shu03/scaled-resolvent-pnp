@@ -1,0 +1,8 @@
+# Install the appropriate PyTorch/CUDA build separately; see README.
+-r requirements-analysis.txt
+scipy==1.11.4
+scikit-image==0.25.2
+Pillow==10.2.0
+opencv-python==4.8.1.78
+PyYAML==6.0.1
+tqdm>=4.66

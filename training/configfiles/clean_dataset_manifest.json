@@ -1,0 +1,35 @@
+{
+  "source": "/root/autodl-tmp/imagenet_val_full",
+  "clean_view": "/root/autodl-tmp/imagenet_val_full_clean19",
+  "source_count": 50000,
+  "excluded_count": 19,
+  "clean_count": 49981,
+  "split_seed": 30,
+  "validation_fraction": 0.02,
+  "train_count": 48982,
+  "validation_count": 999,
+  "paper_test_excluded": [
+    "ILSVRC2012_val_00000491.JPEG",
+    "ILSVRC2012_val_00002289.JPEG",
+    "ILSVRC2012_val_00005941.JPEG",
+    "ILSVRC2012_val_00007658.JPEG",
+    "ILSVRC2012_val_00028884.JPEG",
+    "ILSVRC2012_val_00038157.JPEG",
+    "ILSVRC2012_val_00044012.JPEG"
+  ],
+  "tuning_excluded": [
+    "ILSVRC2012_val_00000222.JPEG",
+    "ILSVRC2012_val_00000149.JPEG",
+    "ILSVRC2012_val_00000348.JPEG",
+    "ILSVRC2012_val_00000494.JPEG",
+    "ILSVRC2012_val_00000228.JPEG",
+    "ILSVRC2012_val_00000259.JPEG",
+    "ILSVRC2012_val_00000013.JPEG",
+    "ILSVRC2012_val_00000342.JPEG",
+    "ILSVRC2012_val_00000595.JPEG",
+    "ILSVRC2012_val_00000354.JPEG",
+    "ILSVRC2012_val_00000182.JPEG",
+    "ILSVRC2012_val_00000217.JPEG"
+  ],
+  "note": "All excluded images were in the old 49,000-image training sampler. Old results are exploratory only; clean models start from the official pretrained denoiser."
+}

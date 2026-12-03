@@ -1,0 +1,596 @@
+{
+  "checkpoint_sha256": "aa34c52880c1a11091cfc9c36128c400ae3ded3db575f34c43a1c298afd0f0c0",
+  "manifest_sha256": "454f0278b41f9d5fa5a69c3478829a7c89030907834fd732697aa929dd5fe141",
+  "main_rows": [
+    {
+      "task": "deblur",
+      "sigma": 0.0025,
+      "method": "direct",
+      "final_psnr": 32.638571368439216,
+      "final_ssim": 0.9200699585584433,
+      "final_state_step_P": 1.1911493319052446e-08,
+      "postrun_fixed_point_residual_P": 1.1806620587739007e-08,
+      "final_native_inclusion_residual": 1.8782784007735152e-08,
+      "restoration_denoiser_calls": 1200.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 2.938335595386369,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.0025,
+      "method": "scaled",
+      "final_psnr": 32.63860166564911,
+      "final_ssim": 0.9200702113665223,
+      "final_state_step_P": 3.143753720902632e-06,
+      "postrun_fixed_point_residual_P": 3.0775944207201805e-06,
+      "final_native_inclusion_residual": 2.6223832083376643e-05,
+      "restoration_denoiser_calls": 10081.285714285714,
+      "mean_inner_calls": 8.401071428571429,
+      "wall_seconds": 10.462610616215638,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.005,
+      "method": "direct",
+      "final_psnr": 29.566801270130917,
+      "final_ssim": 0.8546670213304427,
+      "final_state_step_P": 7.875423767396006e-08,
+      "postrun_fixed_point_residual_P": 7.809785490831553e-08,
+      "final_native_inclusion_residual": 1.243055260386958e-07,
+      "restoration_denoiser_calls": 1200.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 2.4147166279809817,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.005,
+      "method": "scaled",
+      "final_psnr": 29.566436948954927,
+      "final_ssim": 0.8546572140997305,
+      "final_state_step_P": 8.086901324092727e-06,
+      "postrun_fixed_point_residual_P": 8.029015749056773e-06,
+      "final_native_inclusion_residual": 3.090860349134299e-05,
+      "restoration_denoiser_calls": 10040.0,
+      "mean_inner_calls": 8.366666666666665,
+      "wall_seconds": 10.282506479748658,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.01,
+      "method": "direct",
+      "final_psnr": 27.0033829311653,
+      "final_ssim": 0.766227149920126,
+      "final_state_step_P": 1.131973844656715e-06,
+      "postrun_fixed_point_residual_P": 1.124237496422835e-06,
+      "final_native_inclusion_residual": 1.7890823174997675e-06,
+      "restoration_denoiser_calls": 1200.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 2.1807106669460024,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.01,
+      "method": "scaled",
+      "final_psnr": 27.001377034432036,
+      "final_ssim": 0.7661454596458385,
+      "final_state_step_P": 3.937569134394613e-05,
+      "postrun_fixed_point_residual_P": 3.922831312673053e-05,
+      "final_native_inclusion_residual": 7.005701230857852e-05,
+      "restoration_denoiser_calls": 9988.857142857143,
+      "mean_inner_calls": 8.32404761904762,
+      "wall_seconds": 10.295074764106955,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.02,
+      "method": "direct",
+      "final_psnr": 25.10612548401747,
+      "final_ssim": 0.6705645378426965,
+      "final_state_step_P": 3.4184634974841437e-06,
+      "postrun_fixed_point_residual_P": 3.3981644849450324e-06,
+      "final_native_inclusion_residual": 5.407077339081505e-06,
+      "restoration_denoiser_calls": 1200.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 2.4448166202221597,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.02,
+      "method": "scaled",
+      "final_psnr": 25.103426121296422,
+      "final_ssim": 0.6704289159079744,
+      "final_state_step_P": 7.0677104949744e-05,
+      "postrun_fixed_point_residual_P": 7.043972408027213e-05,
+      "final_native_inclusion_residual": 0.00011585137207360471,
+      "restoration_denoiser_calls": 9944.142857142857,
+      "mean_inner_calls": 8.286785714285713,
+      "wall_seconds": 10.215899845319134,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.04,
+      "method": "direct",
+      "final_psnr": 23.576480979982307,
+      "final_ssim": 0.5816264506425819,
+      "final_state_step_P": 6.9966706780584495e-06,
+      "postrun_fixed_point_residual_P": 6.958075703150169e-06,
+      "final_native_inclusion_residual": 1.1072224610683072e-05,
+      "restoration_denoiser_calls": 1200.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 2.300407350063324,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "deblur",
+      "sigma": 0.04,
+      "method": "scaled",
+      "final_psnr": 23.5749673162688,
+      "final_ssim": 0.5815446432587862,
+      "final_state_step_P": 0.00011793506970244271,
+      "postrun_fixed_point_residual_P": 0.00011755131378954448,
+      "final_native_inclusion_residual": 0.000188932962071933,
+      "restoration_denoiser_calls": 9890.57142857143,
+      "mean_inner_calls": 8.242142857142857,
+      "wall_seconds": 10.353242651692458,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.0025,
+      "method": "direct",
+      "final_psnr": 28.878398130264667,
+      "final_ssim": 0.8400151741934634,
+      "final_state_step_P": 3.3695564898025494e-15,
+      "postrun_fixed_point_residual_P": 3.3316373335506577e-15,
+      "final_native_inclusion_residual": 1.39749633547939e-14,
+      "restoration_denoiser_calls": 3000.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 4.859900735318661,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.0025,
+      "method": "scaled",
+      "final_psnr": 28.878453279085097,
+      "final_ssim": 0.8400167828521621,
+      "final_state_step_P": 5.625450740016025e-08,
+      "postrun_fixed_point_residual_P": 5.581391613333842e-08,
+      "final_native_inclusion_residual": 1.1329857309618947e-05,
+      "restoration_denoiser_calls": 28154.0,
+      "mean_inner_calls": 9.38466666666667,
+      "wall_seconds": 27.322389571794442,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.005,
+      "method": "direct",
+      "final_psnr": 28.706485180016866,
+      "final_ssim": 0.8366767773936508,
+      "final_state_step_P": 3.507346695401699e-15,
+      "postrun_fixed_point_residual_P": 3.482102735447792e-15,
+      "final_native_inclusion_residual": 1.538243053399824e-14,
+      "restoration_denoiser_calls": 3000.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 4.71999655770404,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.005,
+      "method": "scaled",
+      "final_psnr": 28.706539231895594,
+      "final_ssim": 0.8366783834050404,
+      "final_state_step_P": 6.320012799943335e-08,
+      "postrun_fixed_point_residual_P": 6.270149404764328e-08,
+      "final_native_inclusion_residual": 1.1243328617219098e-05,
+      "restoration_denoiser_calls": 28137.85714285714,
+      "mean_inner_calls": 9.379285714285714,
+      "wall_seconds": 27.25423459495817,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.01,
+      "method": "direct",
+      "final_psnr": 28.245173804394256,
+      "final_ssim": 0.8259479259386786,
+      "final_state_step_P": 4.311759724359601e-15,
+      "postrun_fixed_point_residual_P": 4.235464537913896e-15,
+      "final_native_inclusion_residual": 1.7331862906953502e-14,
+      "restoration_denoiser_calls": 3000.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 4.636800066701004,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.01,
+      "method": "scaled",
+      "final_psnr": 28.245224682995133,
+      "final_ssim": 0.8259495134233842,
+      "final_state_step_P": 8.001406433068223e-08,
+      "postrun_fixed_point_residual_P": 7.937397098653225e-08,
+      "final_native_inclusion_residual": 1.1051020538899067e-05,
+      "restoration_denoiser_calls": 28102.285714285714,
+      "mean_inner_calls": 9.367428571428572,
+      "wall_seconds": 27.43236372832741,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.02,
+      "method": "direct",
+      "final_psnr": 26.89423686505332,
+      "final_ssim": 0.7942168314223288,
+      "final_state_step_P": 8.787674413546175e-15,
+      "postrun_fixed_point_residual_P": 8.684271340150265e-15,
+      "final_native_inclusion_residual": 2.1026488771578993e-14,
+      "restoration_denoiser_calls": 3000.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 4.8474031037517955,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.02,
+      "method": "scaled",
+      "final_psnr": 26.894281647812498,
+      "final_ssim": 0.7942184494686503,
+      "final_state_step_P": 1.5371310763486389e-07,
+      "postrun_fixed_point_residual_P": 1.5241838549161192e-07,
+      "final_native_inclusion_residual": 1.0556216597020654e-05,
+      "restoration_denoiser_calls": 28004.285714285714,
+      "mean_inner_calls": 9.334761904761907,
+      "wall_seconds": 26.994042661573207,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.04,
+      "method": "direct",
+      "final_psnr": 24.738488304336176,
+      "final_ssim": 0.7255745831355852,
+      "final_state_step_P": 3.6962266724792996e-14,
+      "postrun_fixed_point_residual_P": 3.662287851005601e-14,
+      "final_native_inclusion_residual": 6.110866228266779e-14,
+      "restoration_denoiser_calls": 3000.0,
+      "mean_inner_calls": 1.0,
+      "wall_seconds": 4.819143772125244,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    },
+    {
+      "task": "inpaint",
+      "sigma": 0.04,
+      "method": "scaled",
+      "final_psnr": 24.738527161586124,
+      "final_ssim": 0.725576178875973,
+      "final_state_step_P": 2.761336641831905e-08,
+      "postrun_fixed_point_residual_P": 2.7479202650212827e-08,
+      "final_native_inclusion_residual": 1.1415939183691578e-05,
+      "restoration_denoiser_calls": 27896.285714285714,
+      "mean_inner_calls": 9.298761904761903,
+      "wall_seconds": 27.407743299646036,
+      "total_tolerance_failures": 0,
+      "n_images": 7
+    }
+  ],
+  "paired_scaled_minus_direct": {
+    "deblur": {
+      "0.0025": {
+        "final_psnr": 3.0297209901521326e-05,
+        "final_ssim": 2.5280807893133884e-07,
+        "n_images": 7
+      },
+      "0.005": {
+        "final_psnr": -0.00036432117598548885,
+        "final_ssim": -9.807230712390233e-06,
+        "n_images": 7
+      },
+      "0.01": {
+        "final_psnr": -0.0020058967332618393,
+        "final_ssim": -8.169027428747302e-05,
+        "n_images": 7
+      },
+      "0.02": {
+        "final_psnr": -0.002699362721045365,
+        "final_ssim": -0.00013562193472222667,
+        "n_images": 7
+      },
+      "0.04": {
+        "final_psnr": -0.0015136637135039369,
+        "final_ssim": -8.180738379575432e-05,
+        "n_images": 7
+      }
+    },
+    "inpaint": {
+      "0.0025": {
+        "final_psnr": 5.514882043148158e-05,
+        "final_ssim": 1.6086586987246981e-06,
+        "n_images": 7
+      },
+      "0.005": {
+        "final_psnr": 5.4051878734132485e-05,
+        "final_ssim": 1.606011389654327e-06,
+        "n_images": 7
+      },
+      "0.01": {
+        "final_psnr": 5.087860087676128e-05,
+        "final_ssim": 1.5874847056578695e-06,
+        "n_images": 7
+      },
+      "0.02": {
+        "final_psnr": 4.478275917918495e-05,
+        "final_ssim": 1.6180463216100956e-06,
+        "n_images": 7
+      },
+      "0.04": {
+        "final_psnr": 3.885724995050006e-05,
+        "final_ssim": 1.5957403878592252e-06,
+        "n_images": 7
+      }
+    }
+  },
+  "tau_rows": [
+    {
+      "task": "deblur",
+      "tau": 0.25,
+      "final_psnr": 26.984967962248827,
+      "final_ssim": 0.7654908912720974,
+      "final_state_step_P": 0.00027967991737963636,
+      "postrun_fixed_point_residual_P": 0.00027927240912794296,
+      "final_native_inclusion_residual": 0.0005775341311464828,
+      "restoration_denoiser_calls": 21735.714285714286,
+      "mean_inner_calls": 18.11309523809524,
+      "wall_seconds": 20.72595135441848,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "inpaint",
+      "tau": 0.25,
+      "final_psnr": 28.24426959432241,
+      "final_ssim": 0.8259225823924539,
+      "final_state_step_P": 1.976182885028898e-05,
+      "postrun_fixed_point_residual_P": 1.9705705167337546e-05,
+      "final_native_inclusion_residual": 4.275377360618404e-05,
+      "restoration_denoiser_calls": 60747.857142857145,
+      "mean_inner_calls": 20.249285714285715,
+      "wall_seconds": 55.9915200982775,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "deblur",
+      "tau": 0.4,
+      "final_psnr": 26.998575779685634,
+      "final_ssim": 0.7660331602662265,
+      "final_state_step_P": 8.61808596313855e-05,
+      "postrun_fixed_point_residual_P": 8.591340034309792e-05,
+      "final_native_inclusion_residual": 0.0001496196996327634,
+      "restoration_denoiser_calls": 12979.142857142857,
+      "mean_inner_calls": 10.81595238095238,
+      "wall_seconds": 13.058726004191808,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "inpaint",
+      "tau": 0.4,
+      "final_psnr": 28.24511063210665,
+      "final_ssim": 0.8259459785003098,
+      "final_state_step_P": 3.3604574935712707e-07,
+      "postrun_fixed_point_residual_P": 3.341152336676081e-07,
+      "final_native_inclusion_residual": 1.07277950840721e-05,
+      "restoration_denoiser_calls": 36392.42857142857,
+      "mean_inner_calls": 12.130809523809521,
+      "wall_seconds": 34.82729777587311,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "deblur",
+      "tau": 0.5,
+      "final_psnr": 27.001377034432036,
+      "final_ssim": 0.7661454596458385,
+      "final_state_step_P": 3.937569134394613e-05,
+      "postrun_fixed_point_residual_P": 3.922831312673053e-05,
+      "final_native_inclusion_residual": 7.005701230857852e-05,
+      "restoration_denoiser_calls": 9988.857142857143,
+      "mean_inner_calls": 8.32404761904762,
+      "wall_seconds": 10.295074764106955,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "inpaint",
+      "tau": 0.5,
+      "final_psnr": 28.245224682995133,
+      "final_ssim": 0.8259495134233842,
+      "final_state_step_P": 8.001406433068223e-08,
+      "postrun_fixed_point_residual_P": 7.937397098653225e-08,
+      "final_native_inclusion_residual": 1.1051020538899067e-05,
+      "restoration_denoiser_calls": 28102.285714285714,
+      "mean_inner_calls": 9.367428571428572,
+      "wall_seconds": 27.43236372832741,
+      "total_tolerance_failures": 0
+    }
+  ],
+  "inner_C_rows": [
+    {
+      "task": "deblur",
+      "inner_C": 1.0,
+      "final_psnr": 27.00125031637769,
+      "final_ssim": 0.7661393562077745,
+      "final_state_step_P": 3.9229332246376746e-05,
+      "postrun_fixed_point_residual_P": 7.958115410882348e-05,
+      "final_native_inclusion_residual": 0.0003270730823313069,
+      "restoration_denoiser_calls": 7520.714285714285,
+      "mean_inner_calls": 6.267261904761905,
+      "wall_seconds": 8.425678087132317,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "inpaint",
+      "inner_C": 1.0,
+      "final_psnr": 28.245626320253752,
+      "final_ssim": 0.8259624036384162,
+      "final_state_step_P": 9.517507377066619e-09,
+      "postrun_fixed_point_residual_P": 9.46729373229878e-09,
+      "final_native_inclusion_residual": 0.00011813639142784915,
+      "restoration_denoiser_calls": 21976.0,
+      "mean_inner_calls": 7.325333333333333,
+      "wall_seconds": 21.892902708479337,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "deblur",
+      "inner_C": 0.1,
+      "final_psnr": 27.001377034432036,
+      "final_ssim": 0.7661454596458385,
+      "final_state_step_P": 3.937569134394613e-05,
+      "postrun_fixed_point_residual_P": 3.922831312673053e-05,
+      "final_native_inclusion_residual": 7.005701230857852e-05,
+      "restoration_denoiser_calls": 9988.857142857143,
+      "mean_inner_calls": 8.32404761904762,
+      "wall_seconds": 10.295074764106955,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "inpaint",
+      "inner_C": 0.1,
+      "final_psnr": 28.245224682995133,
+      "final_ssim": 0.8259495134233842,
+      "final_state_step_P": 8.001406433068223e-08,
+      "postrun_fixed_point_residual_P": 7.937397098653225e-08,
+      "final_native_inclusion_residual": 1.1051020538899067e-05,
+      "restoration_denoiser_calls": 28102.285714285714,
+      "mean_inner_calls": 9.367428571428572,
+      "wall_seconds": 27.43236372832741,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "deblur",
+      "inner_C": 0.01,
+      "final_psnr": 27.00139344859102,
+      "final_ssim": 0.7661462879274673,
+      "final_state_step_P": 3.938757916758861e-05,
+      "postrun_fixed_point_residual_P": 3.924022232117161e-05,
+      "final_native_inclusion_residual": 6.235048655596407e-05,
+      "restoration_denoiser_calls": 12468.857142857143,
+      "mean_inner_calls": 10.390714285714285,
+      "wall_seconds": 12.700290027473654,
+      "total_tolerance_failures": 0
+    },
+    {
+      "task": "inpaint",
+      "inner_C": 0.01,
+      "final_psnr": 28.245178965358946,
+      "final_ssim": 0.8259480880064208,
+      "final_state_step_P": 2.0201814160865266e-08,
+      "postrun_fixed_point_residual_P": 2.004736385623801e-08,
+      "final_native_inclusion_residual": 1.029552715053251e-06,
+      "restoration_denoiser_calls": 34244.71428571428,
+      "mean_inner_calls": 11.414904761904761,
+      "wall_seconds": 33.2864182772381,
+      "total_tolerance_failures": 0
+    }
+  ],
+  "inner_M10": {
+    "max_inner": 10,
+    "complete": false,
+    "exit_code": 1,
+    "failure_count": 1,
+    "failures": [
+      {
+        "task": "inpaint",
+        "sigma": 0.01,
+        "method": "scaled",
+        "image": "ILSVRC2012_val_00038157.JPEG.png",
+        "outer_iteration": 2860,
+        "delta": 1.577601692631076e-05,
+        "inner_info": {
+          "calls": 10,
+          "residual": 7.889661265509477e-06,
+          "threshold": 7.88800846315538e-06,
+          "output_bound": 1.5779322531018954e-05,
+          "max_residual_ratio": 0.3273704092193231,
+          "met_tolerance": false
+        },
+        "s_norm": 165.37244635886594,
+        "u_finite": true,
+        "p_finite": true,
+        "absolute_excess": 1.6528023540979064e-09,
+        "relative_excess": 0.0002095335421885558
+      }
+    ]
+  },
+  "inner_M11": {
+    "max_inner": 11,
+    "complete": true,
+    "exit_code": 0,
+    "failure_count": 0,
+    "failures": [],
+    "results": {
+      "deblur": {
+        "0.01": {
+          "scaled": {
+            "final_psnr": 27.001377034432036,
+            "final_ssim": 0.7661454596458385,
+            "best_psnr": 27.05427011117485,
+            "final_state_step_P": 3.937569134394613e-05,
+            "postrun_fixed_point_residual_P": 3.922831312673053e-05,
+            "final_native_inclusion_residual": 7.005701230857852e-05,
+            "restoration_denoiser_calls": 9988.857142857143,
+            "mean_inner_calls": 8.32404761904762,
+            "wall_seconds": 10.373484585966382,
+            "n_images": 7,
+            "total_tolerance_failures": 0
+          }
+        }
+      },
+      "inpaint": {
+        "0.01": {
+          "scaled": {
+            "final_psnr": 28.245224682995133,
+            "final_ssim": 0.8259495134233842,
+            "best_psnr": 28.24839174107185,
+            "final_state_step_P": 8.001406433068223e-08,
+            "postrun_fixed_point_residual_P": 7.937397098653225e-08,
+            "final_native_inclusion_residual": 1.1051020538899067e-05,
+            "restoration_denoiser_calls": 28102.285714285714,
+            "mean_inner_calls": 9.367428571428572,
+            "wall_seconds": 28.060390681028366,
+            "n_images": 7,
+            "total_tolerance_failures": 0
+          }
+        }
+      }
+    }
+  },
+  "all_main_tolerances_passed": true,
+  "max_abs_main_paired_psnr_difference": 0.002699362721045365
+}

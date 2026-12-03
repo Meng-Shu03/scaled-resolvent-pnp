@@ -1,0 +1,8 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261015,
+  "cluster_unit": "source image; average three seed-level paired quantities first",
+  "Table7_matches_manuscript_rounded_values": true,
+  "reference_distances": "averaged from archived postprocessing records; not recomputed from image arrays",
+  "Table9": "copied summary; independently recomputed by verify_results.py"
+}

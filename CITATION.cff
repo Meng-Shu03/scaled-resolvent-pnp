@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the associated article when using these experimental materials."
+title: "Experimental materials for Certified scale control for fixed denoising priors in primal-dual image restoration"
+type: software
+authors:
+  - family-names: Shu
+    given-names: Meng
+  - family-names: Huang
+    given-names: Wei
+version: "2026.12.03"
+abstract: "Archived experimental implementations, configurations, scalar results and reproducibility utilities accompanying the English submission manuscript."

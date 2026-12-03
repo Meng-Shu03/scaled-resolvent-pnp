@@ -1,0 +1,32 @@
+{
+  "version": "scaled-certificate-validation-v1",
+  "source_sha256": "863619d790f4ab8b2140b5bccbbd2680d13c6ae856f4ddd7016df109423c15bb",
+  "checkpoint_sha256": "aa34c52880c1a11091cfc9c36128c400ae3ded3db575f34c43a1c298afd0f0c0",
+  "manifest_sha256": "a6a164692fbcedbd91a1d5cb7d1c79980b95d73cc84ff2b7a54a8dfd1544acdc",
+  "scales": [
+    0.2,
+    0.4,
+    0.8,
+    1.5,
+    2.0,
+    5.0
+  ],
+  "checkpoints": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "images": "rank<2, first frozen seed",
+  "tasks": [
+    "inpaint",
+    "deblur"
+  ],
+  "reference_rms_target": 1e-13,
+  "trace_rms_target": 1e-08,
+  "initialization": "cold u0=s for certificate evaluation",
+  "sampling": "s from actual scaled-PDS trajectory at t=0.4",
+  "certificate": "||D(u_k)-J_{tA}s|| <= ||t u_k+(1-t)D(u_k)-s||",
+  "dtype": "float64",
+  "no_training": true
+}

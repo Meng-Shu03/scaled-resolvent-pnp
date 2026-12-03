@@ -1,0 +1,9 @@
+﻿manuscript_location,experiment,entrypoint,result_directory,scope
+8.1 / Table 2,Observation protocol,restoration/prepare_locked_observations.py,input_manifests/fne_locked_20261013,Frozen observations; original radius conventions
+8.2 / Table 3 / Figure 2,Step-restricted fixed model,restoration/run_fne_external_20261014.py,formal_results/fne_external_20261014/restricted,10 images x 3 seeds x 2 tasks x 4 methods = 240 runs
+8.3 / Table 4 / Figure 3,Step and prior scaling,restoration/run_fne_soft_model_20261014.py,formal_results/fne_soft_model_full_20261014,7 images x 2 tasks x 14 settings = 196 runs
+8.4 / Table 5 / Table S1,Official network reproduction,restoration/run_official_fne_locked.py,formal_results/official_fne_locked_deblur_20261013; formal_results/official_fne_locked_inpaint_20261013,Includes completed results and archived failure records; original network is not globally FNE
+8.5 / Table 6,Certified network / five noise levels,restoration/run_certified_fne_locked.py,formal_results/certified_fne_locked_full_20261014,140 main runs; model evaluated as (I+R)/2
+8.6 / Table 7,Independent images and seeds,restoration/run_fne_external_20261014.py,formal_results/fne_external_20261014/external,30 images x 3 seeds; cluster statistics by image
+8.7 / Table 8 / S2 / S3,Warm starts and parameter ablations,restoration/summarize_fne_external_20261014.py; restoration/summarize_certified_fne_20261014.py,formal_results/fne_external_20261014/analysis; formal_results/certified_fne_summary_20261014,Do not count inner iterations or seeds as independent images
+8.8 / Table 9,Output error certificate,restoration/run_scaled_certificate_validation_20261112.py,certificate_validation,96 network cases / 1638 records; 12 analytical cases

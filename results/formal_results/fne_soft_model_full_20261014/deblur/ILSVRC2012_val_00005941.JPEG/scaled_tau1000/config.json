@@ -1,0 +1,18 @@
+{
+  "label": "scaled_tau1000",
+  "tau": 1.0,
+  "sigma_p": 0.25,
+  "lam": 1.0,
+  "nu": 1.0,
+  "method": "scaled",
+  "C": 0.1,
+  "warm": false,
+  "target": 1e-07,
+  "max_outer": 6000,
+  "inner_p": 1.1,
+  "inner_cap": 400,
+  "step_margin": 0.25,
+  "image": "ILSVRC2012_val_00005941.JPEG.png",
+  "task": "deblur",
+  "noise_sigma": 0.01
+}

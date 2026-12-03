@@ -1,0 +1,18 @@
+{
+  "label": "direct_tau1200",
+  "tau": 1.2,
+  "sigma_p": 0.25,
+  "lam": 1.0,
+  "nu": 1.0,
+  "method": "direct",
+  "C": 0.1,
+  "warm": false,
+  "target": 1e-07,
+  "max_outer": 6000,
+  "inner_p": 1.1,
+  "inner_cap": 400,
+  "step_margin": 0.08333333333333337,
+  "image": "ILSVRC2012_val_00044012.JPEG.png",
+  "task": "inpaint",
+  "noise_sigma": 0.01
+}

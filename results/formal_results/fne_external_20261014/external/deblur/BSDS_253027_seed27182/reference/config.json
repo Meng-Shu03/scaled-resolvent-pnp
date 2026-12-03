@@ -1,0 +1,21 @@
+{
+  "label": "reference",
+  "tau": 1.0,
+  "sigma_p": 0.25,
+  "lam": 1.0,
+  "nu": 1.0,
+  "method": "scaled",
+  "C": 1e-05,
+  "warm": false,
+  "target": 1e-09,
+  "max_outer": 10000,
+  "inner_p": 1.1,
+  "inner_cap": 400,
+  "regime": "external",
+  "step_margin": 0.25,
+  "image": "BSDS_253027_seed27182.png",
+  "task": "deblur",
+  "noise_sigma": 0.01,
+  "source_id": "253027",
+  "seed": 27182
+}

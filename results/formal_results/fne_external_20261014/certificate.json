@@ -1,0 +1,98 @@
+{
+  "source_checkpoint": "/root/autodl-tmp/PnP-MMO-imaging/certified_results/cert_a08_clean_fullmodel.pth",
+  "source_sha256": "aa34c52880c1a11091cfc9c36128c400ae3ded3db575f34c43a1c298afd0f0c0",
+  "effective_weights_sha256": "d4d2d1b9ed48bb3ea28859ee64434e9217ce982aaf2561b51f4278c1d44b1c0c",
+  "proof": "For every offset W, b^2 I-W^T W is verified positive definite by exact integer Bareiss/Sylvester arithmetic; triangle inequality for circular shifts and composition with ReLU.",
+  "layers": [
+    {
+      "layer": 0,
+      "offset_upper_bounds": [
+        "120351/500000000",
+        "374059/500000000",
+        "149249/1000000000",
+        "235537/200000000",
+        "994409067/1000000000",
+        "292161/250000000",
+        "42267/200000000",
+        "690597/1000000000",
+        "204697/1000000000"
+      ],
+      "sum_upper_bound_rational": "499500047/500000000",
+      "sum_upper_bound": 0.999000094
+    },
+    {
+      "layer": 1,
+      "offset_upper_bounds": [
+        "508291/1000000000",
+        "341593/250000000",
+        "221483/500000000",
+        "934069/500000000",
+        "99076229/100000000",
+        "914999/500000000",
+        "381999/1000000000",
+        "1387891/1000000000",
+        "9043/20000000"
+      ],
+      "sum_upper_bound_rational": "199800019/200000000",
+      "sum_upper_bound": 0.999000095
+    },
+    {
+      "layer": 2,
+      "offset_upper_bounds": [
+        "128169/250000000",
+        "274367/200000000",
+        "84137/200000000",
+        "28431/15625000",
+        "990284443/1000000000",
+        "1894431/1000000000",
+        "3931/5000000",
+        "1374721/1000000000",
+        "535519/1000000000"
+      ],
+      "sum_upper_bound_rational": "499500047/500000000",
+      "sum_upper_bound": 0.999000094
+    },
+    {
+      "layer": 3,
+      "offset_upper_bounds": [
+        "146247/250000000",
+        "1383123/1000000000",
+        "465653/1000000000",
+        "363487/200000000",
+        "495175513/500000000",
+        "455433/250000000",
+        "618989/1000000000",
+        "271963/200000000",
+        "597333/1000000000"
+      ],
+      "sum_upper_bound_rational": "499500047/500000000",
+      "sum_upper_bound": 0.999000094
+    },
+    {
+      "layer": 4,
+      "offset_upper_bounds": [
+        "39473/250000000",
+        "11879/12500000",
+        "168717/1000000000",
+        "169853/125000000",
+        "198708149/200000000",
+        "700129/500000000",
+        "285521/1000000000",
+        "929733/1000000000",
+        "208083/1000000000"
+      ],
+      "sum_upper_bound_rational": "999000093/1000000000",
+      "sum_upper_bound": 0.999000093
+    }
+  ],
+  "R_bound_rational": "24875261453197630366656939914487890784155241/25000000000000000000000000000000000000000000",
+  "R_bound": 0.9950104581279052,
+  "alpha_D": 0.8,
+  "theta": 0.625,
+  "F_identity": "F=(I+R)/2",
+  "F_contraction_upper": 0.9975052290639526,
+  "F_strong_monotonicity_lower": 0.0024947709360473858,
+  "A_strong_monotonicity_lower": 0.002501010384064302,
+  "scope": "Global real-arithmetic map with saved binary64 weights; GPU evaluation roundoff is not interval-certified.",
+  "source_double_vs_frozen_max_abs": 8.881784197001252e-16
+}

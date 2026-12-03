@@ -1,0 +1,19 @@
+{
+  "checkpoint_sha256": "c626f5ad955801ee03a6cc14b60b98309b9d8865e3c1ccaebf3cde35de9585f9",
+  "manifest_sha256": "454f0278b41f9d5fa5a69c3478829a7c89030907834fd732697aa929dd5fe141",
+  "task": "inpaint",
+  "sigma": 0.0025,
+  "image": "ILSVRC2012_val_00044012.JPEG.png",
+  "pair_definition": "u1=s; u2=u1-(4/3)*(0.5*u1+0.5*D(u1)-s)",
+  "all_finite": true,
+  "dx_norm_sq": 3.4374167919158936,
+  "dD_norm_sq": 45.6269645690918,
+  "inner_product_dD_dx": -4.339186668395996,
+  "FNE_gap_dDnormsq_minus_inner": 49.96615123748779,
+  "normalized_FNE_gap": 14.535959489986212,
+  "D_Lipschitz_ratio_on_pair": 3.643297968163689,
+  "twoD_minus_I_ratio_on_pair": 7.690503142829175,
+  "FNE_inequality_holds": false,
+  "nonexpansive_reflection_holds": false,
+  "interpretation": "A positive FNE gap and ||(2D-I)dx||/||dx||>1 are a finite-pair violation of firm nonexpansiveness (well beyond float32 roundoff)."
+}

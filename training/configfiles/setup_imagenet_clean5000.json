@@ -1,0 +1,8 @@
+{
+  "path_dataset": "/root/autodl-tmp/imagenet_val_clean5000/",
+  "path_dataset_pnp": "/root/autodl-tmp/imagenet_val_clean5000/",
+  "pattern_red": "*.JPEG",
+  "root_folder": "/root/autodl-tmp/PnP-MMO-imaging/",
+  "source_manifest": "configfiles/clean_dataset_manifest.json",
+  "note": "First 5000 sorted entries from the clean 49981-image view; paper test and tuning images excluded."
+}

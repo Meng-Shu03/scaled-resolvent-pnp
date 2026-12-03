@@ -1,0 +1,21 @@
+{
+  "label": "reference",
+  "tau": 0.4,
+  "sigma_p": 0.25,
+  "lam": 1.0,
+  "nu": 0.25,
+  "method": "scaled",
+  "C": 1e-05,
+  "warm": true,
+  "target": 1e-09,
+  "max_outer": 10000,
+  "inner_p": 1.1,
+  "inner_cap": 400,
+  "regime": "restricted",
+  "step_margin": 0.25,
+  "image": "BSDS_38092_seed16180.png",
+  "task": "inpaint",
+  "noise_sigma": 0.01,
+  "source_id": "38092",
+  "seed": 16180
+}

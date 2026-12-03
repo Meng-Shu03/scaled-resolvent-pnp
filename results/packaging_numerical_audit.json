@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "verification_kind": "archived-data audit, not GPU inference",
+  "network_cases": 96,
+  "network_records": 1638,
+  "analytic_cases": 12,
+  "maximum_error_to_certificate_ratio": 0.9989406094248675,
+  "maximum_reference_aware_ratio": 0.9989497895848102,
+  "maximum_reference_certificate_rms": 9.893488801688747e-14,
+  "table9_recomputed": [
+    {
+      "t": 0.2,
+      "q": 0.6666666666666667,
+      "mean_calls": 28.75,
+      "median_ratio": 0.9974355635268333,
+      "maximum_ratio": 0.9989406094248675
+    },
+    {
+      "t": 0.4,
+      "q": 0.4285714285714286,
+      "mean_calls": 14.5,
+      "median_ratio": 0.9935604661529689,
+      "maximum_ratio": 0.9972800808122225
+    },
+    {
+      "t": 0.8,
+      "q": 0.11111111111111108,
+      "mean_calls": 6.125,
+      "median_ratio": 0.9838713555298974,
+      "maximum_ratio": 0.9933452266383629
+    },
+    {
+      "t": 1.5,
+      "q": 0.2,
+      "mean_calls": 8.375,
+      "median_ratio": 0.9710598315245378,
+      "maximum_ratio": 0.9883081819569445
+    },
+    {
+      "t": 2.0,
+      "q": 0.3333333333333333,
+      "mean_calls": 12.1875,
+      "median_ratio": 0.9637687706171405,
+      "maximum_ratio": 0.9858769961171556
+    },
+    {
+      "t": 5.0,
+      "q": 0.6666666666666666,
+      "mean_calls": 32.4375,
+      "median_ratio": 0.9338697076357737,
+      "maximum_ratio": 0.976712480126063
+    }
+  ],
+  "per_run_summary_counts": {
+    "fne_external_20261014": 1140,
+    "fne_soft_model_full_20261014": 196,
+    "official_fne_locked_deblur_20261013": 70,
+    "official_fne_locked_inpaint_20261013": 41,
+    "certified_fne_locked_full_20261014": 140
+  },
+  "errors": []
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "file": "deblur_scaled_tau0333.csv",
+    "source_npz_sha256": "6e27601e91367a60916706a7d74c5f87892970b19e9dffb2974c7b724348d9c1",
+    "rows": 2136,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "deblur",
+    "label": "scaled_tau0333"
+  },
+  {
+    "file": "deblur_scaled_tau0667.csv",
+    "source_npz_sha256": "bf2546537e36166718881d6943fc88f890362717c5d867ab8ffbf1f6c540cb58",
+    "rows": 1180,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "deblur",
+    "label": "scaled_tau0667"
+  },
+  {
+    "file": "deblur_scaled_tau1200.csv",
+    "source_npz_sha256": "ff24f7547aa9b578d9558bd8fa0dd9b765e4e32687d6125ae3a69e4faf90de14",
+    "rows": 1196,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "deblur",
+    "label": "scaled_tau1200"
+  },
+  {
+    "file": "deblur_direct_tau0667.csv",
+    "source_npz_sha256": "288ec4afc16124c35eb9616fd22116b60faa73228451b1871cc1ff90db089d76",
+    "rows": 835,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "deblur",
+    "label": "direct_tau0667"
+  },
+  {
+    "file": "inpaint_scaled_tau0333.csv",
+    "source_npz_sha256": "4d570d97c94193cec648bf4954fae119dfd04db7159e1f1fce3cac5260938af3",
+    "rows": 2459,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "inpaint",
+    "label": "scaled_tau0333"
+  },
+  {
+    "file": "inpaint_scaled_tau0667.csv",
+    "source_npz_sha256": "6dc195f74b30f00a611e663f4021e5352fce7217e84f3d7e432701ed61276b3b",
+    "rows": 1230,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "inpaint",
+    "label": "scaled_tau0667"
+  },
+  {
+    "file": "inpaint_scaled_tau1200.csv",
+    "source_npz_sha256": "668c0955242124b5546c1e9221429496df03b49e236e92049a28dd3c47262a41",
+    "rows": 1154,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "inpaint",
+    "label": "scaled_tau1200"
+  },
+  {
+    "file": "inpaint_direct_tau0667.csv",
+    "source_npz_sha256": "4e6080f32933a58d3b06709a60a3d56c994905b735773da22e9c3849ea6c8f6f",
+    "rows": 854,
+    "image": "ILSVRC2012_val_00000491.JPEG.png",
+    "task": "inpaint",
+    "label": "direct_tau0667"
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "data_parallel_unwrapped": true,
+  "comparisons": [
+    {
+      "state": "/root/autodl-tmp/PnP-MMO-imaging/certified_identity_clean/cert_w16_d5_a0p8_s0/last_state.pt",
+      "exact_parameters_match": false,
+      "config": {
+        "alpha_avg": 0.8,
+        "width": 16,
+        "depth": 5,
+        "layer_norm": 0.999,
+        "random_init": false,
+        "epochs": 30,
+        "batchSize": 32,
+        "learning_rate": 0.0001,
+        "noise_level": 0.01,
+        "seed": 0,
+        "pth_config_file": "configfiles/setup_imagenet_clean5000.json",
+        "outf": "certified_identity_clean",
+        "resume": "",
+        "max_train_batches": -1,
+        "max_val_batches": -1
+      },
+      "record": {
+        "epoch": 30,
+        "seconds": 5.165739059448242,
+        "train_loss": 9.876033611551786e-05,
+        "train_input_snr": 33.541446032362074,
+        "train_output_snr": 33.59795782279249,
+        "validation_loss": 9.881789083010517e-05,
+        "validation_input_snr": 33.23977581175434,
+        "validation_output_snr": 33.303126508318655,
+        "certificate": {
+          "method": "sum of per-offset channel-matrix spectral norms",
+          "boundary": "circular",
+          "activation_lipschitz": 1.0,
+          "layer_bounds": [
+            {
+              "raw": 1.0035067796707153,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.012479305267334,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.0113595724105835,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.0127161741256714,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.0034685134887695,
+              "used_upper_bound": 0.999
+            }
+          ],
+          "R_lipschitz_upper_bound": 0.995009990004999,
+          "alpha": 0.8,
+          "averaged_by_construction": true
+        }
+      }
+    },
+    {
+      "state": "/root/autodl-tmp/PnP-MMO-imaging/certified_identity_clean/cert_w16_d5_a0p8_s0/best_state.pt",
+      "exact_parameters_match": true,
+      "config": {
+        "alpha_avg": 0.8,
+        "width": 16,
+        "depth": 5,
+        "layer_norm": 0.999,
+        "random_init": false,
+        "epochs": 30,
+        "batchSize": 32,
+        "learning_rate": 0.0001,
+        "noise_level": 0.01,
+        "seed": 0,
+        "pth_config_file": "configfiles/setup_imagenet_clean5000.json",
+        "outf": "certified_identity_clean",
+        "resume": "",
+        "max_train_batches": -1,
+        "max_val_batches": -1
+      },
+      "record": {
+        "epoch": 3,
+        "seconds": 5.473580360412598,
+        "train_loss": 9.828891260050503e-05,
+        "train_input_snr": 33.56069985600729,
+        "train_output_snr": 33.63684785861211,
+        "validation_loss": 9.737056279846001e-05,
+        "validation_input_snr": 33.811654616879956,
+        "validation_output_snr": 33.924465323350844,
+        "certificate": {
+          "method": "sum of per-offset channel-matrix spectral norms",
+          "boundary": "circular",
+          "activation_lipschitz": 1.0,
+          "layer_bounds": [
+            {
+              "raw": 1.004747986793518,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.009203553199768,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.0095360279083252,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.009494423866272,
+              "used_upper_bound": 0.999
+            },
+            {
+              "raw": 1.0056241750717163,
+              "used_upper_bound": 0.999
+            }
+          ],
+          "R_lipschitz_upper_bound": 0.995009990004999,
+          "alpha": 0.8,
+          "averaged_by_construction": true
+        }
+      }
+    }
+  ],
+  "dataset_config": {
+    "path_dataset": "/root/autodl-tmp/imagenet_val_clean5000/",
+    "path_dataset_pnp": "/root/autodl-tmp/imagenet_val_clean5000/",
+    "pattern_red": "*.JPEG",
+    "root_folder": "/root/autodl-tmp/PnP-MMO-imaging/",
+    "source_manifest": "configfiles/clean_dataset_manifest.json",
+    "note": "First 5000 sorted entries from the clean 49981-image view; paper test and tuning images excluded."
+  }
+}

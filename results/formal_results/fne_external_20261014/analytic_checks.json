@@ -1,0 +1,133 @@
+{
+  "cases": 16,
+  "rows": [
+    {
+      "nu": 1.0,
+      "tau": 0.6666666666666666,
+      "a": 0.1,
+      "method": "scaled",
+      "error": 1.442287273125529e-09,
+      "iterations": 915
+    },
+    {
+      "nu": 1.0,
+      "tau": 0.6666666666666666,
+      "a": 0.1,
+      "method": "direct",
+      "error": 1.6971265230215009e-09,
+      "iterations": 101
+    },
+    {
+      "nu": 1.0,
+      "tau": 0.6666666666666666,
+      "a": 3.0,
+      "method": "scaled",
+      "error": 2.2548241525791686e-10,
+      "iterations": 647
+    },
+    {
+      "nu": 1.0,
+      "tau": 0.6666666666666666,
+      "a": 3.0,
+      "method": "direct",
+      "error": 1.894389154769733e-09,
+      "iterations": 388
+    },
+    {
+      "nu": 1.0,
+      "tau": 1.2,
+      "a": 0.1,
+      "method": "scaled",
+      "error": 8.522188873154137e-10,
+      "iterations": 1061
+    },
+    {
+      "nu": 1.0,
+      "tau": 1.2,
+      "a": 0.1,
+      "method": "direct",
+      "error": 1.8356604750338015e-09,
+      "iterations": 107
+    },
+    {
+      "nu": 1.0,
+      "tau": 1.2,
+      "a": 3.0,
+      "method": "scaled",
+      "error": 8.31652393656792e-11,
+      "iterations": 1128
+    },
+    {
+      "nu": 1.0,
+      "tau": 1.2,
+      "a": 3.0,
+      "method": "direct",
+      "error": 1.9368306932837385e-09,
+      "iterations": 259
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.2,
+      "a": 0.1,
+      "method": "scaled",
+      "error": 7.912272846247655e-10,
+      "iterations": 1346
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.2,
+      "a": 0.1,
+      "method": "direct",
+      "error": 1.8869190402362562e-09,
+      "iterations": 376
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.2,
+      "a": 3.0,
+      "method": "scaled",
+      "error": 3.7278245668672907e-10,
+      "iterations": 1045
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.2,
+      "a": 3.0,
+      "method": "direct",
+      "error": 1.9110059323837946e-09,
+      "iterations": 1326
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.4,
+      "a": 0.1,
+      "method": "scaled",
+      "error": 3.1757932643541303e-10,
+      "iterations": 1331
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.4,
+      "a": 0.1,
+      "method": "direct",
+      "error": 1.9186788175072134e-09,
+      "iterations": 368
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.4,
+      "a": 3.0,
+      "method": "scaled",
+      "error": 7.102396449220953e-10,
+      "iterations": 883
+    },
+    {
+      "nu": 0.25,
+      "tau": 0.4,
+      "a": 3.0,
+      "method": "direct",
+      "error": 1.936640173712457e-09,
+      "iterations": 832
+    }
+  ]
+}

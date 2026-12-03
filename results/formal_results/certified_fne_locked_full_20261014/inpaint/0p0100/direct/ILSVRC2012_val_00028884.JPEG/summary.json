@@ -1,0 +1,43 @@
+{
+  "task": "inpaint",
+  "sigma": 0.01,
+  "method": "direct",
+  "image": "ILSVRC2012_val_00028884.JPEG.png",
+  "iterations": 3000,
+  "tau": 0.5,
+  "sigma_p": 0.99,
+  "radius": 1.454368422099435,
+  "alpha_n": 0.82,
+  "native_model": "A/tau",
+  "final_psnr": 27.263970144486883,
+  "final_ssim": 0.8617625418571618,
+  "best_psnr": 27.286047388856943,
+  "best_psnr_iteration": 269,
+  "final_state_step_P": 1.869393475642525e-15,
+  "postrun_fixed_point_residual_P": 1.8388572182991518e-15,
+  "final_native_inclusion_residual": 1.0130348706397241e-14,
+  "final_cross_model_inclusion_residual": 0.3380592125224437,
+  "restoration_denoiser_calls": 3000,
+  "postrun_diagnostic_calls": 1,
+  "total_denoiser_calls_measured": 3001,
+  "mean_inner_calls": 1.0,
+  "max_inner_calls": 1,
+  "tolerance_failures": 0,
+  "max_inner_residual_over_threshold": 0.0,
+  "max_observed_inner_residual_ratio": 0.0,
+  "postrun_inner": {
+    "calls": 1,
+    "residual": 0.0,
+    "threshold": 0.0,
+    "output_bound": 0.0,
+    "max_residual_ratio": 0.0,
+    "residuals": [],
+    "met_tolerance": true
+  },
+  "wall_seconds": 4.624157913029194,
+  "operator_equivalence": {
+    "forward_max_abs": 0.0,
+    "adjoint_max_abs": 0.0
+  },
+  "all_finite": true
+}

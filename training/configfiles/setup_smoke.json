@@ -1,0 +1,6 @@
+{
+    "path_dataset": "/root/autodl-tmp/PnP-MMO-imaging/datasets/smoke_imagenet/",
+    "path_dataset_pnp": "/root/autodl-tmp/PnP-MMO-imaging/datasets/smoke_imagenet/",
+    "pattern_red": "*.JPEG",
+    "root_folder": "/root/autodl-tmp/PnP-MMO-imaging/"
+}

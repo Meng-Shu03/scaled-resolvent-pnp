@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+assets/
+runs/
+reproduced/
+*.pth
+*.pt
+*.npy
+*.npz
+.env
+*.pem
+*.key

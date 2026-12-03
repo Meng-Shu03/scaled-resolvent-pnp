@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "python_files_parsed": 52,
+  "original_source_files_verified": 62,
+  "secret_scan": "pattern scan; no values printed",
+  "weights_in_public_package": false,
+  "new_GPU_inference_run": false,
+  "errors": []
+}

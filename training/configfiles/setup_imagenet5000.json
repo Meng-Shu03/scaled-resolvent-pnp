@@ -1,0 +1,6 @@
+{
+  "path_dataset": "/root/autodl-tmp/imagenet_val_5000/",
+  "path_dataset_pnp": "/root/autodl-tmp/imagenet_val_5000/",
+  "pattern_red": "*.JPEG",
+  "root_folder": "/root/autodl-tmp/PnP-MMO-imaging/"
+}

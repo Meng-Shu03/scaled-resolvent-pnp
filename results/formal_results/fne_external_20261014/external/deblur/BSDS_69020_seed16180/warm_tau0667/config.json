@@ -1,0 +1,21 @@
+{
+  "label": "warm_tau0667",
+  "tau": 0.6666666666666666,
+  "sigma_p": 0.25,
+  "lam": 1.0,
+  "nu": 1.0,
+  "method": "scaled",
+  "C": 0.1,
+  "warm": true,
+  "target": 1e-07,
+  "max_outer": 10000,
+  "inner_p": 1.1,
+  "inner_cap": 400,
+  "regime": "external",
+  "step_margin": 0.75,
+  "image": "BSDS_69020_seed16180.png",
+  "task": "deblur",
+  "noise_sigma": 0.01,
+  "source_id": "69020",
+  "seed": 16180
+}

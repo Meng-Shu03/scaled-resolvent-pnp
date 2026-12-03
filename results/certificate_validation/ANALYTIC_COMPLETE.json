@@ -1,0 +1,9 @@
+{
+  "cases": 12,
+  "all_exact_bounds_verified": true,
+  "maximum_ratio_above_roundoff": 1.0000003374514557,
+  "raw_maximum_ratio": 1.0000456695896882,
+  "identity_maximum_ratio_above_roundoff": 1.0000003374514557,
+  "roundoff_threshold_rms": 1e-10,
+  "numerical_acceptance": "error <= certificate*(1+2e-10)+2e-14"
+}

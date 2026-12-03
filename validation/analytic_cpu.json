@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "exact_rational_blocks": 0,
+  "weight_bound_check": "not run; private weights not supplied",
+  "R_bound_rational": "24875261453197630366656939914487890784155241/25000000000000000000000000000000000000000000",
+  "synthetic_cases": [
+    {
+      "case": "identity",
+      "t": 0.2,
+      "calls": 70,
+      "max_ratio_above_roundoff": 1.0000003632110486,
+      "final_residual_rms": 7.039763844478759e-13
+    },
+    {
+      "case": "identity",
+      "t": 0.4,
+      "calls": 34,
+      "max_ratio_above_roundoff": 1.0000000056937504,
+      "final_residual_rms": 7.155298559511058e-13
+    },
+    {
+      "case": "identity",
+      "t": 0.8,
+      "calls": 14,
+      "max_ratio_above_roundoff": 1.0000000000006124,
+      "final_residual_rms": 3.9147297436817487e-13
+    },
+    {
+      "case": "identity",
+      "t": 1.5,
+      "calls": 19,
+      "max_ratio_above_roundoff": 1.0000000008391574,
+      "final_residual_rms": 2.608607944310126e-13
+    },
+    {
+      "case": "identity",
+      "t": 2,
+      "calls": 27,
+      "max_ratio_above_roundoff": 1.0,
+      "final_residual_rms": 3.9147444111662477e-13
+    },
+    {
+      "case": "identity",
+      "t": 5,
+      "calls": 70,
+      "max_ratio_above_roundoff": 1.000000027682809,
+      "final_residual_rms": 7.039846657838994e-13
+    },
+    {
+      "case": "diagonal",
+      "t": 0.2,
+      "calls": 68,
+      "max_ratio_above_roundoff": 0.9522564092479142,
+      "final_residual_rms": 6.997699791521888e-13
+    },
+    {
+      "case": "diagonal",
+      "t": 0.4,
+      "calls": 33,
+      "max_ratio_above_roundoff": 0.8897599255965806,
+      "final_residual_rms": 8.601984398865425e-13
+    },
+    {
+      "case": "diagonal",
+      "t": 0.8,
+      "calls": 14,
+      "max_ratio_above_roundoff": 0.8393786471083733,
+      "final_residual_rms": 2.3922273311051805e-13
+    },
+    {
+      "case": "diagonal",
+      "t": 1.5,
+      "calls": 18,
+      "max_ratio_above_roundoff": 0.8476415935554756,
+      "final_residual_rms": 7.63316512450834e-13
+    },
+    {
+      "case": "diagonal",
+      "t": 2,
+      "calls": 26,
+      "max_ratio_above_roundoff": 0.8684383809522254,
+      "final_residual_rms": 6.385455349136687e-13
+    },
+    {
+      "case": "diagonal",
+      "t": 5,
+      "calls": 68,
+      "max_ratio_above_roundoff": 0.9479098509978967,
+      "final_residual_rms": 6.997673966832022e-13
+    }
+  ],
+  "scope": "Independent CPU diagnostic; new NumPy inputs, not a rerun of archived GPU traces"
+}
