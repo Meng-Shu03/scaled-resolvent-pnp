@@ -50,6 +50,12 @@ the two checks are reported separately.
 The scope of each check and the distinction between original and final statistical
 settings are recorded in [archive provenance](docs/ARCHIVE_PROVENANCE.md).
 
+The certified training provenance is described in [TRAINING.md](docs/TRAINING.md).
+The archived command-line seed was 0, while the effective split and training
+seeds were 30 because the historical loader reset the global RNG. The revised
+entry point makes both seeds explicit and sorts input filenames before dataset
+construction.
+
 ## Image-restoration experiments
 
 The archived server used Python 3.10.8, PyTorch 2.1.2 with CUDA 12.1 and an NVIDIA
@@ -68,6 +74,10 @@ model and label its output as reproduction of the archived numerical values.
 The portable launcher validates the required asset hashes and writes into a new
 directory. It adapts checkpoint paths in a working copy without changing solver
 updates, tolerances, or denoiser parameters.
+
+The public restoration runner can load either a training checkpoint dictionary
+(`state_dict` plus `config`) or the historical serialized full model. Trained
+weights remain excluded from this repository.
 
 ```bash
 # Print the exact launch plan, without running or copying anything

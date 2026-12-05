@@ -9,6 +9,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
+import sys
 import time
 
 import cv2
@@ -18,6 +19,12 @@ import torch
 import torch.nn.functional as tf
 from skimage.metrics import structural_similarity
 from pnppds.operators import get_observation_operators
+
+# Permit loading the public training checkpoint dictionary when this script is
+# run from the restoration directory.
+TRAINING_ROOT = Path(__file__).resolve().parents[1] / 'training'
+if str(TRAINING_ROOT) not in sys.path:
+    sys.path.insert(0, str(TRAINING_ROOT))
 
 
 def dump(path, obj):
@@ -73,7 +80,21 @@ def exact_spectral_bound(matrix):
 
 class FrozenCertified:
     def __init__(self, modelpath, out, device):
-        model = torch.load(modelpath, map_location='cpu', weights_only=False)
+        payload = torch.load(modelpath, map_location='cpu', weights_only=False)
+        if isinstance(payload, dict) and 'state_dict' in payload:
+            from models.certified_averaged import CertifiedAveragedCNN
+            config = payload.get('config', {})
+            required = ['width', 'depth', 'alpha_avg', 'layer_norm']
+            missing = [key for key in required if key not in config]
+            if missing:
+                raise ValueError('Checkpoint config is missing: {}'.format(', '.join(missing)))
+            model = CertifiedAveragedCNN(
+                channels=3, width=config['width'], depth=config['depth'],
+                alpha=config['alpha_avg'], layer_norm=config['layer_norm'],
+                identity_init=not config.get('random_init', False))
+            model.load_state_dict(payload['state_dict'])
+        else:
+            model = payload
         model = (model.module if hasattr(model, 'module') else model).double().eval()
         assert abs(model.alpha - .8) < 1e-12
         self.weights, self.biases, arrays, layers = [], [], {}, []

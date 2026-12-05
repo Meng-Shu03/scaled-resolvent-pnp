@@ -20,7 +20,8 @@ class imnetDataset(D.Dataset):
         self.transform = transform
         self.channels = channels
         if reduction_size is None:
-            self.filenames = glob.glob(osp.join(path_data, pattern))
+            # Filename order is part of the data protocol.
+            self.filenames = sorted(glob.glob(osp.join(path_data, pattern)))
         else:
             filenames_list = sorted(glob.glob(osp.join(path_data, pattern)))   
             self.filenames = filenames_list[:reduction_size]
@@ -63,7 +64,9 @@ class imnetDataset(D.Dataset):
 def get_dataset(path_dataset='/datasets/ImageNet/', path_red_dataset='/datasets/BSDS300/', random_seed=30, bs=50,
                 patchSize=64, red=False, red_size=25, channels=3, pattern_red='*.JPEG', num_workers=6):
     """
-    Returns the dataloader for the dataset
+    Returns the dataloader for the dataset. ``random_seed`` controls the
+    split and sampler construction; callers should reseed after this function
+    if training uses a separate random stream.
     """
 
     data_transform_true = transforms.Compose([

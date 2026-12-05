@@ -24,7 +24,14 @@ def parse_args():
     p.add_argument('--batchSize', type=int, default=32)
     p.add_argument('--learning_rate', type=float, default=1e-4)
     p.add_argument('--noise_level', type=float, default=0.01)
-    p.add_argument('--seed', type=int, default=0)
+    # Retain the archived process seed, while exposing the two effective
+    # random streams explicitly.
+    p.add_argument('--seed', type=int, default=0,
+                   help='initial process seed retained for historical commands')
+    p.add_argument('--split_seed', type=int, default=30,
+                   help='seed used to shuffle train/validation indices')
+    p.add_argument('--train_seed', type=int, default=30,
+                   help='seed restored after data loading for training RNG')
     p.add_argument('--pth_config_file', type=str, required=True)
     p.add_argument('--outf', type=str, default='certified_runs')
     p.add_argument('--resume', type=str, default='',
@@ -51,7 +58,14 @@ def main():
         path_dataset=config['path_dataset'],
         path_red_dataset=config['path_dataset_pnp'],
         patchSize=45, red=True, red_size=10, channels=3,
-        bs=opt.batchSize, pattern_red=config['pattern_red'])
+        bs=opt.batchSize, pattern_red=config['pattern_red'],
+        random_seed=opt.split_seed)
+
+    # The loader seeds sampler construction. Restore a separate training seed
+    # so the effective RNG is explicit rather than an implementation detail.
+    torch.manual_seed(opt.train_seed)
+    np.random.seed(opt.train_seed)
+    torch.cuda.manual_seed_all(opt.train_seed)
 
     model = CertifiedAveragedCNN(
         channels=3, width=opt.width, depth=opt.depth,
@@ -137,6 +151,8 @@ def main():
             'validation_input_snr': va_in / va_n,
             'validation_output_snr': va_snr / va_n,
             'certificate': model.certificate(),
+            'seed': opt.train_seed,
+            'split_seed': opt.split_seed,
         }
         with open(history_path, 'a') as f:
             f.write(json.dumps(record) + '\n')
