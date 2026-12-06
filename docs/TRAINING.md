@@ -15,8 +15,12 @@ than using the source model's training averaging coefficient 0.8 directly.
 
 Use the frozen image-selection metadata in
 `training/configfiles/clean_dataset_manifest.json`. Obtain the images separately.
-Copy `training/configfiles/setup_imagenet_clean5000.json` to a working config and
-change its dataset paths for your installation. Do not edit the archived config.
+The configuration corresponding to the paper's certified training run is
+`training/configfiles/setup_imagenet_clean5000.json`; copy it to a working config
+and change its dataset paths for your installation. Do not edit the archived
+config. The similarly named `training/configfiles/setup_imagenet5000.json` is a
+legacy generic 5,000-image configuration and is not the configuration recorded
+in the paper's training lineage. Do not substitute it for the clean-data config.
 Update `path_dataset`, `path_dataset_pnp`, and `root_folder` to the corresponding
 local directories; preserve the archived image selection and filename pattern.
 

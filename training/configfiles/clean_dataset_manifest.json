@@ -31,5 +31,5 @@
     "ILSVRC2012_val_00000182.JPEG",
     "ILSVRC2012_val_00000217.JPEG"
   ],
-  "note": "All excluded images were in the old 49,000-image training sampler. Old results are exploratory only; clean models start from the official pretrained denoiser."
+  "note": "All excluded images were in the old 49,000-image training sampler. Historical results from that sampler are exploratory only. The certified network used in the paper was trained with the clean 5,000-image configuration from the prescribed near-identity initialization and did not load an official pretrained denoiser."
 }
