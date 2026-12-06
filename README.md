@@ -2,7 +2,8 @@
 
 Experimental materials accompanying **Certified scale control for fixed denoising
 priors in primal–dual image restoration**, by Meng Shu and Wei Huang. This
-package follows the English submission manuscript supplied on 3 December 2026.
+package follows the English submission manuscript supplied on 6 December 2026
+(46 pages).
 
 The repository contains solver and training code, frozen configurations, scalar
 experimental records, table reanalysis, and plotting utilities. Trained network
@@ -130,8 +131,8 @@ separately obtained ImageNet data and does not guarantee the identical checkpoin
 The public contents are code, configurations, input-selection manifests and
 scalar numerical records. They do not include private weights, image arrays,
 server credentials or the manuscript PDF. A statement template is supplied in
-`docs/data_code_availability.tex`; replace its repository URL only after this
-package has actually been published.
+`docs/data_code_availability.tex`; it records the public repository URL and the
+scope of the released materials.
 
 For source-license scopes and third-party assets, see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The original notices are retained.
