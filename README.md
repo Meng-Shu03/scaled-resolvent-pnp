@@ -1,9 +1,9 @@
 # Scaled-resolvent PnP experiments
 
 Experimental materials accompanying **Certified scale control for fixed denoising
-priors in primal–dual image restoration**, by Meng Shu and Wei Huang. This
-package follows the English submission manuscript supplied on 6 December 2026
-(46 pages).
+priors in primal–dual image restoration**, by Meng Shu, Wei Huang, and Manxia Cao.
+This package follows the English submission manuscript revised on 8 December 2026
+(45 pages).
 
 The repository contains solver and training code, frozen configurations, scalar
 experimental records, table reanalysis, and plotting utilities. Trained network

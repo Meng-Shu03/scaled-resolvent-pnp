@@ -1,7 +1,8 @@
 # Archive provenance
 
-The release is mapped to the 46-page English submission manuscript supplied on
-6 December 2026. `docs/experiment_map.csv` is the current section/table map.
+The release is mapped to the 45-page English submission manuscript revised on
+8 December 2026, by Meng Shu, Wei Huang, and Manxia Cao.
+`docs/experiment_map.csv` is the current section/table map.
 
 The restoration and training Python sources and numerical result files are
 copied from the sealed 13 November 2026 submission archive. Original filenames,
